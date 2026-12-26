@@ -40,13 +40,13 @@ disagree, the principle wins and we fix the pillar.
 
 | # | Pillar | In one line |
 |---|--------|-------------|
-| 01 | **Money** | Every fee, balance, and rule of money fits on one page you can read. |
-| 02 | **Secrets** | We never print secret values — we only name the files that hold them. |
-| 03 | **Rules** | Any rule that applies to you is short and plain — you can read it all at once. |
-| 04 | **Proof** | Every claim comes with proof anyone can check, for free. |
-| 05 | **Failure** | Things break loudly and we fix them openly — no silent errors. |
-| 06 | **Power** | We write down who decides what — and anyone can read that list. |
-| 07 | **Language** | Plain words first, in many languages, so anyone can use it. |
+| 01 | [**Cloud**](pillars/01-cloud.md) | We rent the machines and keep the exits — a written plan to leave any provider within 30 days. |
+| 02 | [**Trust**](pillars/02-trust.md) | You can check it, not just believe it — every claim comes with its proof. |
+| 03 | [**Software**](pillars/03-software.md) | The README is a promise — the code keeps it, or the README changes. |
+| 04 | [**Security**](pillars/04-security.md) | We guard for real, not for show — and never print a secret, only the name of the file that holds it. |
+| 05 | [**Protocol**](pillars/05-protocol.md) | Systems talk in the open — formats anyone can read, and every way in written down. |
+| 06 | [**Process**](pillars/06-process.md) | Work happens where people can see it — each decision with its reason written beside it. |
+| 07 | [**Law & regulation**](pillars/07-law.md) | We know every law we must follow, list them in public, and follow them in the open. |
 
 ## Languages
 
