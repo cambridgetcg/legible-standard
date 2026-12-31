@@ -71,3 +71,7 @@ The kingdom signs first. Anyone may sign next.
 
 Hand this page to a stranger. Ask them: "After one read, can you tell
 me what this is and how to sign?" The answer must be yes.
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
